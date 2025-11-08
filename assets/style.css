@@ -1,0 +1,17 @@
+/* Simple styles for Library Book Tracker */
+body { font-family: Arial, Helvetica, sans-serif; background: #f7f7f7; color: #222; margin: 0; padding: 0; }
+.container { max-width: 900px; margin: 36px auto; background: #fff; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+h1 { margin-top: 0; }
+.table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+.table th, .table td { padding: 8px 10px; border: 1px solid #e5e5e5; text-align: left; }
+.table th { background: #fafafa; }
+.actions a { margin-right: 8px; color: #1a73e8; text-decoration: none; }
+.form-row { margin-bottom: 12px; }
+label { display: block; margin-bottom: 6px; font-weight: bold; }
+input[type="text"], input[type="number"] { width: 100%; padding: 8px; box-sizing: border-box; border: 1px solid #ddd; border-radius: 4px; }
+button, .btn { background: #1a73e8; color: #fff; border: none; padding: 8px 12px; border-radius: 4px; cursor: pointer; }
+.btn.secondary { background: #6c757d; }
+.notice { padding: 10px; margin-bottom: 10px; border-radius: 4px; }
+.notice.success { background: #e6ffed; color: #1b8a4a; border: 1px solid #c8f3d0; }
+.notice.error { background: #ffecec; color: #b72b2b; border: 1px solid #f1c4c4; }
+.small { font-size: 0.9em; color: #555; }
